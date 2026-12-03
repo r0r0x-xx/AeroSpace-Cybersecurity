@@ -19,18 +19,11 @@ did not exist before:
   stops it, side by side.
 - **Case studies.** Six incidents and vulnerabilities that actually happened,
   with sources, instead of theory.
-- **What is legal.** The old version explained jamming without saying that
-  doing it is a criminal offence in most of the world. That was my mistake and
-  it is fixed.
-- **Getting started.** A four week path from nothing, with what each step
-  costs. Most of it is free.
 
 The reading list also went from a pile of links to a list where every entry
-says what it is and why it is there, and the repository finally has a licence,
-so you can translate it, teach from it and build on it.
+says what it is and why it is there.
 
-Everything is built on public sources and open standards. No course material,
-nothing behind a paywall, nothing you need an account for.
+Everything is built on public sources and open standards. 
 
 **This is a starting point, not a reference manual.** Each chapter assumes only
 what came before it. If you already know what a TLE is and why SDLS exists, you
