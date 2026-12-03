@@ -29,6 +29,8 @@ Everything is built on public sources and open standards.
 what came before it. If you already know what a TLE is and why SDLS exists, you
 are past this guide and the reading list at the end is the useful part.
 
+This project is intended solely for educational purposes. The author is not responsible for any misuse or damage caused by this content. Always ensure you have the appropriate authorization before conducting any security testing.
+
 ---
 
 ## Read it in this order
