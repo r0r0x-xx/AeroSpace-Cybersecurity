@@ -1,11 +1,36 @@
 # Aerospace Cybersecurity
 
-An open introduction to the security of space systems: satellites, the radio
-link, and the ground stations that fly them.
+Hey Folks! I started this back in 2023 as a pile of notes from teaching myself
+aerospace technology, and for three years it lived here as one very long page.
+This is the rewrite I kept promising myself I would do.
 
-I started this in 2023 as a pile of notes from teaching myself this field. It
-is still that, only organised. Everything here is built on public sources and
-open standards, so you can check every claim and reuse any of it.
+**What changed since the first version**
+
+The single page is now twelve chapters you can read in order, and six of them
+did not exist before:
+
+- **Standards and frameworks.** Which body publishes what, which documents are
+  free, and the three to open first. CCSDS used to be a passing mention here
+  and SDLS was not mentioned at all.
+- **The spacecraft as a target.** The old version covered the user, the link
+  and the ground. The satellite itself was missing from the security half.
+- **Defence.** There were nine attack families and no counterpart to any of
+  them. Now every attack has the thing that detects it and the thing that
+  stops it, side by side.
+- **Case studies.** Six incidents and vulnerabilities that actually happened,
+  with sources, instead of theory.
+- **What is legal.** The old version explained jamming without saying that
+  doing it is a criminal offence in most of the world. That was my mistake and
+  it is fixed.
+- **Getting started.** A four week path from nothing, with what each step
+  costs. Most of it is free.
+
+The reading list also went from a pile of links to a list where every entry
+says what it is and why it is there, and the repository finally has a licence,
+so you can translate it, teach from it and build on it.
+
+Everything is built on public sources and open standards. No course material,
+nothing behind a paywall, nothing you need an account for.
 
 **This is a starting point, not a reference manual.** Each chapter assumes only
 what came before it. If you already know what a TLE is and why SDLS exists, you
